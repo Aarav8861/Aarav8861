@@ -13,7 +13,7 @@
 <!-- Minimal Contact Links -->
 <a href="https://www.linkedin.com/in/aarav-gupta-software-developer"><img src="https://img.shields.io/badge/LinkedIn-0b080c?style=for-the-badge&logo=linkedin&logoColor=c2a4ff&labelColor=16111e" alt="LinkedIn" /></a>
 <a href="mailto:guptaaarav44@gmail.com"><img src="https://img.shields.io/badge/Email-guptaaarav44%40gmail.com-0b080c?style=for-the-badge&logo=gmail&logoColor=c2a4ff&labelColor=16111e" alt="Email" /></a>
-<a href="https://github.com/Aarav8861/aarav-portfolio"><img src="https://img.shields.io/badge/Portfolio-Source-0b080c?style=for-the-badge&logo=vercel&logoColor=c2a4ff&labelColor=16111e" alt="Portfolio" /></a>
+<a href="https://aarav-portfolio-mauve.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0b080c?style=for-the-badge&logo=vercel&logoColor=c2a4ff&labelColor=16111e" alt="Portfolio" /></a>
 <img src="https://img.shields.io/badge/Location-Pune%2C%20India-0b080c?style=for-the-badge&labelColor=16111e&color=2a184a" alt="Pune, India" />
 
 </div>
@@ -37,7 +37,7 @@ I'm a **Software Engineer II at Barclays** working where hard distributed-system
 | [**CHAMBER**](https://github.com/Aarav8861/Chamber) | Circuit-breaking, hardened MCP boundary & enforcement router for AI agents (embedded OPA Rego v1, Redis Lua CBs, HITL gate, `sqlglot` AST & PII scrub, 105-case red-team suite) | `Go` · `OPA Rego` · `Redis` · `Python` · `ONNX` |
 | [**PRISMA**](https://github.com/Aarav8861/PRISMA) | Multi-agent risk & compliance platform (GNN anomaly detector, RL mitigation strategist, compliance sentinel, communicator) | `Python` · `GNN` · `RL` · `Multi-Agent AI` |
 | [**DocumentQAChatbot**](https://github.com/Aarav8861/DocumentQAChatbot) | Retrieval-augmented Q&A pipeline over technical documents using vector similarity search and LLM grounding | `Python` · `RAG` · `LLMs` · `Vector DB` |
-| [**aarav-portfolio**](https://github.com/Aarav8861/aarav-portfolio) | Interactive 3D portfolio featuring Rapier physics spheres, GSAP ScrollTrigger timelines, and architecture inspector modals | `React` · `TypeScript` · `Three.js` · `GSAP` |
+| [**aarav-portfolio**](https://aarav-portfolio-mauve.vercel.app/) ([code](https://github.com/Aarav8861/aarav-portfolio)) | Interactive 3D portfolio featuring Rapier physics spheres, GSAP ScrollTrigger timelines, and architecture inspector modals | `React` · `TypeScript` · `Three.js` · `GSAP` |
 | [**Route-Visualizer**](https://github.com/Aarav8861/Route-Visualizer) | Interactive pathfinding algorithm visualizer for exploring graph search strategies in real time | `JavaScript` · `Algorithms` |
 | [**Time-Tagger**](https://github.com/Aarav8861/Time-Tagger) | Lightweight productivity and time-tracking utility for organizing work sessions | `Web` |
 
@@ -58,8 +58,12 @@ I'm a **Software Engineer II at Barclays** working where hard distributed-system
 ### Activity & Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Aarav8861&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c2a4ff&icon_color=c2a4ff&text_color=eae5ec&ring_color=c2a4ff" alt="Aarav's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarav8861&layout=compact&hide_border=true&bg_color=0d1117&title_color=c2a4ff&text_color=eae5ec&langs_count=6" alt="Top Languages" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=Aarav8861&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c2a4ff&icon_color=c2a4ff&text_color=eae5ec&ring_color=c2a4ff" alt="Aarav's GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarav8861&layout=compact&hide_border=true&bg_color=0d1117&title_color=c2a4ff&text_color=eae5ec&langs_count=6" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img height="148" src="https://streak-stats.demolab.com?user=Aarav8861&hide_border=true&background=0D1117&stroke=2A184A&ring=C2A4FF&fire=C2A4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C2A4FF&sideLabels=EAE5EC&dates=9E95B0" alt="GitHub Streak" />
 </div>
 
 <br />
