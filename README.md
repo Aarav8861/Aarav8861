@@ -11,10 +11,13 @@
 <br />
 
 <!-- Minimal Contact Links -->
-<a href="https://www.linkedin.com/in/aarav-gupta-software-developer"><img src="https://img.shields.io/badge/LinkedIn-0b080c?style=for-the-badge&logo=linkedin&logoColor=c2a4ff&labelColor=16111e" alt="LinkedIn" /></a>
-<a href="mailto:guptaaarav44@gmail.com"><img src="https://img.shields.io/badge/Email-0b080c?style=for-the-badge&logo=gmail&logoColor=c2a4ff&labelColor=16111e" alt="Email" /></a>
-<a href="https://aarav-portfolio-mauve.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0b080c?style=for-the-badge&logo=vercel&logoColor=c2a4ff&labelColor=16111e" alt="Portfolio" /></a>
-<img src="https://img.shields.io/badge/Location-Pune%2C%20India-0b080c?style=for-the-badge&labelColor=16111e&color=2a184a" alt="Pune, India" />
+<p align="center">
+  <a href="https://aarav-portfolio-mauve.vercel.app/"><strong>Portfolio ↗</strong></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aarav-gupta-software-developer"><strong>LinkedIn ↗</strong></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="mailto:guptaaarav44@gmail.com"><strong>guptaaarav44@gmail.com</strong></a>
+</p>
 
 </div>
 
