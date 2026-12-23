@@ -1,0 +1,9 @@
+<svg width="138" height="38" viewBox="0 0 138 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.75" y="0.75" width="136.5" height="36.5" rx="18.25" fill="#161024" stroke="#c2a4ff" stroke-opacity="0.45" stroke-width="1.2"/>
+  <rect x="17" y="12" width="14" height="14" rx="2.5" stroke="#c2a4ff" stroke-width="1.4"/>
+  <circle cx="21" cy="16.2" r="1.1" fill="#c2a4ff"/>
+  <line x1="21" y1="18.6" x2="21" y2="23" stroke="#c2a4ff" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M24.2 23V19.6C24.2 18.8 24.8 18.4 25.5 18.4C26.3 18.4 26.8 18.9 26.8 19.7V23" stroke="#c2a4ff" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="40" y="23.5" fill="#f3edff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600" letter-spacing="0.4">LinkedIn</text>
+  <path d="M115 23L121 17M121 17H116.5M121 17V21.5" stroke="#c2a4ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

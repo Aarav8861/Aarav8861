@@ -10,13 +10,13 @@
 
 <br />
 
-<!-- Minimal Contact Links -->
+<!-- Custom Obsidian-Violet Pill Buttons -->
 <p align="center">
-  <a href="https://aarav-portfolio-mauve.vercel.app/"><strong>Portfolio ↗</strong></a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/aarav-gupta-software-developer"><strong>LinkedIn ↗</strong></a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="mailto:guptaaarav44@gmail.com"><strong>guptaaarav44@gmail.com</strong></a>
+  <a href="https://aarav-portfolio-mauve.vercel.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="38" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aarav-gupta-software-developer"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="38" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:guptaaarav44@gmail.com"><img src="./assets/btn-email.svg" alt="guptaaarav44@gmail.com" height="38" /></a>
 </p>
 
 </div>
