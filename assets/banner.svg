@@ -1,0 +1,74 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b080c"/>
+      <stop offset="55%" stop-color="#140d21"/>
+      <stop offset="100%" stop-color="#21123a"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 40) rotate(28) scale(460 220)">
+      <stop offset="0%" stop-color="#7f40ff" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#7f40ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1030 220) rotate(-18) scale(420 210)">
+      <stop offset="0%" stop-color="#c2a4ff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#c2a4ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c2a4ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#c2a4ff" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#c2a4ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#c2a4ff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Base Rounded Card -->
+  <rect width="1200" height="270" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="270" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="270" rx="18" fill="url(#glowLeft)"/>
+  <rect width="1200" height="270" rx="18" fill="url(#glowRight)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="268.5" rx="17.25" stroke="#c2a4ff" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- Subtle Left Distributed-Systems Node Motif -->
+  <g opacity="0.55" stroke="#c2a4ff" stroke-width="1.1">
+    <line x1="88" y1="84" x2="162" y2="128" stroke-opacity="0.35"/>
+    <line x1="162" y1="128" x2="112" y2="196" stroke-opacity="0.3"/>
+    <line x1="162" y1="128" x2="236" y2="96" stroke-opacity="0.28"/>
+    <line x1="112" y1="196" x2="210" y2="206" stroke-opacity="0.22"/>
+    <circle cx="88" cy="84" r="4" fill="#c2a4ff" stroke="none"/>
+    <circle cx="162" cy="128" r="5.5" fill="#7f40ff" stroke="#c2a4ff"/>
+    <circle cx="112" cy="196" r="3.5" fill="#c2a4ff" stroke="none" opacity="0.75"/>
+    <circle cx="236" cy="96" r="3" fill="#c2a4ff" stroke="none" opacity="0.6"/>
+    <circle cx="210" cy="206" r="2.8" fill="#c2a4ff" stroke="none" opacity="0.5"/>
+  </g>
+
+  <!-- Subtle Right Agent-Flow Motif -->
+  <g opacity="0.5" stroke="#c2a4ff" stroke-width="1.1">
+    <line x1="976" y1="74" x2="1056" y2="116" stroke-opacity="0.3"/>
+    <line x1="1056" y1="116" x2="1124" y2="82" stroke-opacity="0.3"/>
+    <line x1="1056" y1="116" x2="1086" y2="188" stroke-opacity="0.35"/>
+    <line x1="998" y1="196" x2="1086" y2="188" stroke-opacity="0.25"/>
+    <circle cx="976" cy="74" r="3" fill="#c2a4ff" stroke="none" opacity="0.6"/>
+    <circle cx="1056" cy="116" r="5.5" fill="#7f40ff" stroke="#c2a4ff"/>
+    <circle cx="1124" cy="82" r="4" fill="#c2a4ff" stroke="none"/>
+    <circle cx="1086" cy="188" r="4" fill="#c2a4ff" stroke="none" opacity="0.8"/>
+    <circle cx="998" cy="196" r="3" fill="#c2a4ff" stroke="none" opacity="0.55"/>
+  </g>
+
+  <!-- Center Typography -->
+  <text x="600" y="90" text-anchor="middle" fill="#c2a4ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" letter-spacing="4" font-weight="600">
+    PUNE, INDIA  ·  SWE II @ BARCLAYS
+  </text>
+
+  <text x="600" y="156" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-1.5">
+    Aarav Gupta
+  </text>
+
+  <text x="600" y="198" text-anchor="middle" fill="#d9c6ff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" letter-spacing="2.2" font-weight="500">
+    SOFTWARE ENGINEER  ·  SYSTEMS &amp; APPLIED AI
+  </text>
+
+  <!-- Subtle Bottom Accent Line -->
+  <rect x="280" y="226" width="640" height="1.5" fill="url(#lineGrad)"/>
+</svg>

@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- Header Banner (obsidian -> violet gradient matching portfolio) -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b080c,55:1c1230,100:2a184a&height=190&section=header&text=Aarav%20Gupta&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Software%20Engineer%20%C2%B7%20Systems%20%26%20Applied%20AI&descSize=18&descColor=c2a4ff&descAlignY=63&animation=fadeIn" alt="Aarav Gupta Banner" />
+<!-- Header Banner (local SVG matching portfolio obsidian + violet theme) -->
+<img width="100%" src="./assets/banner.svg" alt="Aarav Gupta — Software Engineer · Systems & Applied AI" />
 
 <!-- Animated Typing Subhead -->
 <a href="https://github.com/Aarav8861">
@@ -12,7 +12,7 @@
 
 <!-- Minimal Contact Links -->
 <a href="https://www.linkedin.com/in/aarav-gupta-software-developer"><img src="https://img.shields.io/badge/LinkedIn-0b080c?style=for-the-badge&logo=linkedin&logoColor=c2a4ff&labelColor=16111e" alt="LinkedIn" /></a>
-<a href="mailto:guptaaarav44@gmail.com"><img src="https://img.shields.io/badge/Email-guptaaarav44%40gmail.com-0b080c?style=for-the-badge&logo=gmail&logoColor=c2a4ff&labelColor=16111e" alt="Email" /></a>
+<a href="mailto:guptaaarav44@gmail.com"><img src="https://img.shields.io/badge/Email-0b080c?style=for-the-badge&logo=gmail&logoColor=c2a4ff&labelColor=16111e" alt="Email" /></a>
 <a href="https://aarav-portfolio-mauve.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0b080c?style=for-the-badge&logo=vercel&logoColor=c2a4ff&labelColor=16111e" alt="Portfolio" /></a>
 <img src="https://img.shields.io/badge/Location-Pune%2C%20India-0b080c?style=for-the-badge&labelColor=16111e&color=2a184a" alt="Pune, India" />
 
@@ -83,5 +83,5 @@ I'm a **Software Engineer II at Barclays** working where hard distributed-system
   <sub>Open to interesting backend, distributed systems, and applied AI roles — reach out anytime at <a href="mailto:guptaaarav44@gmail.com">guptaaarav44@gmail.com</a>.</sub>
 </div>
 
-<!-- Footer Wave -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b080c,55:1c1230,100:2a184a&height=90&section=footer" alt="" />
+<!-- Subtle Divider Footer -->
+<img width="100%" src="./assets/footer.svg" alt="" />
