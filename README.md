@@ -37,11 +37,9 @@ I'm a **Software Engineer II at Barclays** working where hard distributed-system
 
 | Project | What It Solves | Core Stack |
 | :--- | :--- | :--- |
-| [**CHAMBER**](https://github.com/Aarav8861/Chamber) | Circuit-breaking, hardened MCP boundary & enforcement router for AI agents (embedded OPA Rego v1, Redis Lua CBs, HITL gate, `sqlglot` AST & PII scrub, 105-case red-team suite) | `Go` · `OPA Rego` · `Redis` · `Python` · `ONNX` |
-| [**PRISMA**](https://github.com/Aarav8861/PRISMA) | Proactive Risk Intelligence for Solvency Management — multi-agent AI platform with GNN anomaly detection, RL mitigation, and compliance sentinel | `TypeScript` · `Python` · `GNN` · `RL` |
-| [**DocumentQAChatbot**](https://github.com/Aarav8861/DocumentQAChatbot) | RAG chatbot over Indian Census documents supporting QA, table extraction, chart generation, summarization, and Python data analysis | `Python` · `LangChain` · `ChromaDB` · `Streamlit` |
-| [**aarav-portfolio**](https://aarav-portfolio-mauve.vercel.app/) ([code](https://github.com/Aarav8861/aarav-portfolio)) | Interactive 3D portfolio featuring Rapier physics spheres, GSAP ScrollTrigger timelines, and architecture inspector modals | `TypeScript` · `React` · `Three.js` · `GSAP` |
-| [**Route-Visualizer**](https://github.com/Aarav8861/Route-Visualizer) | Interactive visualization tool for exploring pathfinding and graph search algorithms | `Python` · `Algorithms` |
+| [**CHAMBER**](https://github.com/Aarav8861/Chamber) | Circuit-breaking, hardened MCP boundary & enforcement router for AI agents (embedded OPA Rego v1, Redis Lua CBs, HITL gate, `sqlglot` AST & PII scrub, 114 Python tests + 10 Go test packages) | `Go` · `OPA Rego` · `Redis` · `Python` · `ONNX` |
+| [**DocumentQAChatbot**](https://github.com/Aarav8861/DocumentQAChatbot) | RAG chatbot over Indian Census documents supporting QA, table extraction, chart generation, summarization, and Python data analysis | `Python` · `LangChain` · `ChromaDB` · `Groq` · `Streamlit` |
+| [**PRISMA**](https://github.com/Aarav8861/PRISMA) | Multi-agent solvency risk prototype with LangGraph orchestration, automated ratio analysis, PDF reporting, and streaming chat over synthetic bank data | `Python` · `FastAPI` · `LangGraph` · `Ollama` · `React` |
 | [**Time-Tagger**](https://github.com/Aarav8861/Time-Tagger) | Manifest V3 Chrome extension for saving, labeling, and jumping to timestamps in YouTube videos | `JavaScript` · `Chrome Extension (MV3)` |
 
 <br />
