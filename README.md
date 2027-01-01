@@ -1,25 +1,90 @@
-<img width="100%" src="./assets/banner.svg" alt="Aarav Gupta · Software Engineer II at Barclays · Systems and applied AI" />
+<div align="center">
 
-At **Barclays**, I use Java, Spring Boot, Kafka and PostgreSQL to build payment systems spanning 5+ networks. Previously, I worked on document retrieval at **Boston Scientific**.
+<!-- Header Banner (local SVG matching portfolio obsidian + violet theme) -->
+<img width="100%" src="./assets/banner.svg" alt="Aarav Gupta — Software Engineer · Systems & Applied AI" />
 
-I’m interested in backend, distributed systems and applied AI roles. [LinkedIn](https://www.linkedin.com/in/aarav-gupta-software-developer) · [Email](mailto:guptaaarav44@gmail.com)
+<!-- Animated Typing Subhead -->
+<a href="https://github.com/Aarav8861">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=C2A4FF&center=true&vCenter=true&width=640&lines=Scaling+global+payment+rails+%40+Barclays;Building+zero-trust+AI+gateways+(Go+%2B+OPA+Rego);Orchestrating+multi-agent+Python+remediation+pipelines;1%2C500%2B+DSA+problems+%C2%B7+AWS+Certified+AI+Practitioner" alt="Typing SVG" />
+</a>
 
-## Selected projects
+<br />
 
-### [CHAMBER](https://github.com/Aarav8861/Chamber) · Go, Python, Redis, PostgreSQL
+<!-- Custom Obsidian-Violet Pill Buttons -->
+<p align="center">
+  <a href="https://aarav-portfolio-mauve.vercel.app/"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="38" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aarav-gupta-software-developer"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="38" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:guptaaarav44@gmail.com"><img src="./assets/btn-email.svg" alt="guptaaarav44@gmail.com" height="38" /></a>
+</p>
 
-What happens when an AI agent asks to delete a record? CHAMBER sits between the agent and its tools. It pauses high-risk requests for human review and binds each approval to one caller and one request.
+</div>
 
-Try the dashboard’s approval demo. The first approved call goes through and a second attempt gets HTTP 403. The [architecture notes](https://github.com/Aarav8861/Chamber#architecture) explain how the Go gateway and Python service divide the work. [View the CI workflow](https://github.com/Aarav8861/Chamber/blob/main/.github/workflows/ci.yml)
+<br />
 
-### [Document QA Chatbot](https://github.com/Aarav8861/DocumentQAChatbot) · Python, FastAPI, Chroma, Streamlit
+### About Me
 
-Ask which district has the highest literacy rate in Karnataka, then check the cited Census passage. The [retriever](https://github.com/Aarav8861/DocumentQAChatbot/blob/master/backend/retriever.py) combines keyword and vector search so a question can match both district names and related concepts.
+I'm a **Software Engineer II at Barclays** working where hard distributed-systems problems meet applied AI. I scale global payment rails across 5+ networks, previously built RAG knowledge pipelines at **Boston Scientific**, and engineer security-first agentic systems like **CHAMBER** and **Project Lotus**.
 
-### [Time Tagger](https://github.com/Aarav8861/Time-Tagger) · JavaScript, Chrome Manifest V3
+- **At work:** Java 21, Spring Boot, Apache Kafka, PostgreSQL, AWS — plus **Project Lotus**, a 5-agent Python/LangGraph remediation platform cutting security-fix turnaround from days to under 15 minutes.
+- **Building in the open:** Zero-trust MCP agent gateways, multi-agent risk orchestration, and clean low-level/systems design.
+- **Certs & problem solving:** AWS Certified AI Practitioner · AWS Certified Cloud Practitioner · 1,500+ DSA problems solved.
 
-Save a timestamp without leaving a YouTube video. The [player integration](https://github.com/Aarav8861/Time-Tagger/blob/main/contentScript.js) keeps bookmarks sorted by playback time, with a separate list for each video.
+<br />
 
----
+### Featured Work
 
-AWS Certified AI Practitioner · AWS Certified Cloud Practitioner · 1,500+ algorithm and data structure problems solved
+| Project | What It Solves | Core Stack |
+| :--- | :--- | :--- |
+| [**CHAMBER**](https://github.com/Aarav8861/Chamber) | Circuit-breaking, hardened MCP boundary & enforcement router for AI agents (embedded OPA Rego v1, Redis Lua CBs, HITL gate, `sqlglot` AST & PII scrub, 105-case red-team suite) | `Go` · `OPA Rego` · `Redis` · `Python` · `ONNX` |
+| [**PRISMA**](https://github.com/Aarav8861/PRISMA) | Proactive Risk Intelligence for Solvency Management — multi-agent AI platform with GNN anomaly detection, RL mitigation, and compliance sentinel | `TypeScript` · `Python` · `GNN` · `RL` |
+| [**DocumentQAChatbot**](https://github.com/Aarav8861/DocumentQAChatbot) | RAG chatbot over Indian Census documents supporting QA, table extraction, chart generation, summarization, and Python data analysis | `Python` · `LangChain` · `ChromaDB` · `Streamlit` |
+| [**aarav-portfolio**](https://aarav-portfolio-mauve.vercel.app/) ([code](https://github.com/Aarav8861/aarav-portfolio)) | Interactive 3D portfolio featuring Rapier physics spheres, GSAP ScrollTrigger timelines, and architecture inspector modals | `TypeScript` · `React` · `Three.js` · `GSAP` |
+| [**Route-Visualizer**](https://github.com/Aarav8861/Route-Visualizer) | Interactive visualization tool for exploring pathfinding and graph search algorithms | `Python` · `Algorithms` |
+| [**Time-Tagger**](https://github.com/Aarav8861/Time-Tagger) | Manifest V3 Chrome extension for saving, labeling, and jumping to timestamps in YouTube videos | `JavaScript` · `Chrome Extension (MV3)` |
+
+<br />
+
+### Tech Stack
+
+| Domain | Tools & Technologies |
+| :--- | :--- |
+| **Languages** | ![Go](https://img.shields.io/badge/Go-16111e?style=flat-square&logo=go&logoColor=c2a4ff) ![Java](https://img.shields.io/badge/Java_17/21-16111e?style=flat-square&logo=openjdk&logoColor=c2a4ff) ![Python](https://img.shields.io/badge/Python-16111e?style=flat-square&logo=python&logoColor=c2a4ff) ![TypeScript](https://img.shields.io/badge/TypeScript-16111e?style=flat-square&logo=typescript&logoColor=c2a4ff) ![SQL](https://img.shields.io/badge/SQL-16111e?style=flat-square&logo=postgresql&logoColor=c2a4ff) ![C++](https://img.shields.io/badge/C++-16111e?style=flat-square&logo=cplusplus&logoColor=c2a4ff) |
+| **Backend & Systems** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-16111e?style=flat-square&logo=springboot&logoColor=c2a4ff) ![FastAPI](https://img.shields.io/badge/FastAPI-16111e?style=flat-square&logo=fastapi&logoColor=c2a4ff) ![Kafka](https://img.shields.io/badge/Apache_Kafka-16111e?style=flat-square&logo=apachekafka&logoColor=c2a4ff) ![Node.js](https://img.shields.io/badge/Node.js-16111e?style=flat-square&logo=nodedotjs&logoColor=c2a4ff) ![REST](https://img.shields.io/badge/REST_APIs-16111e?style=flat-square&color=2a184a) |
+| **AI & Agentic** | ![LangGraph](https://img.shields.io/badge/LangGraph-16111e?style=flat-square&color=2a184a) ![LangChain](https://img.shields.io/badge/LangChain-16111e?style=flat-square&logo=langchain&logoColor=c2a4ff) ![MCP](https://img.shields.io/badge/MCP-16111e?style=flat-square&color=2a184a) ![Bedrock](https://img.shields.io/badge/Amazon_Bedrock-16111e?style=flat-square&logo=amazonaws&logoColor=c2a4ff) ![Pinecone](https://img.shields.io/badge/Pinecone-16111e?style=flat-square&color=2a184a) ![OPA](https://img.shields.io/badge/OPA_Rego-16111e?style=flat-square&color=2a184a) |
+| **Cloud & Platform** | ![AWS](https://img.shields.io/badge/AWS-16111e?style=flat-square&logo=amazonaws&logoColor=c2a4ff) ![Docker](https://img.shields.io/badge/Docker-16111e?style=flat-square&logo=docker&logoColor=c2a4ff) ![Kubernetes](https://img.shields.io/badge/Kubernetes-16111e?style=flat-square&logo=kubernetes&logoColor=c2a4ff) ![Linux](https://img.shields.io/badge/Linux-16111e?style=flat-square&logo=linux&logoColor=c2a4ff) ![GitHub Actions](https://img.shields.io/badge/CI/CD-16111e?style=flat-square&logo=githubactions&logoColor=c2a4ff) |
+| **Data & Observability** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16111e?style=flat-square&logo=postgresql&logoColor=c2a4ff) ![Redis](https://img.shields.io/badge/Redis-16111e?style=flat-square&logo=redis&logoColor=c2a4ff) ![MongoDB](https://img.shields.io/badge/MongoDB-16111e?style=flat-square&logo=mongodb&logoColor=c2a4ff) ![Grafana](https://img.shields.io/badge/Grafana-16111e?style=flat-square&logo=grafana&logoColor=c2a4ff) ![Kibana](https://img.shields.io/badge/Kibana-16111e?style=flat-square&logo=kibana&logoColor=c2a4ff) |
+
+<br />
+
+### Activity & Stats
+
+<div align="center">
+  <img height="158" src="https://github-readme-stats.vercel.app/api?username=Aarav8861&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c2a4ff&icon_color=c2a4ff&text_color=eae5ec&ring_color=c2a4ff" alt="Aarav's GitHub Stats" />
+  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarav8861&layout=compact&hide_border=true&bg_color=0d1117&title_color=c2a4ff&text_color=eae5ec&langs_count=6" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img height="148" src="https://streak-stats.demolab.com?user=Aarav8861&hide_border=true&background=0D1117&stroke=2A184A&ring=C2A4FF&fire=C2A4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C2A4FF&sideLabels=EAE5EC&dates=9E95B0" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<!-- Contribution Snake (auto-generated via .github/workflows/snake.yml once enabled) -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aarav8861/Aarav8861/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aarav8861/Aarav8861/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Aarav8861/Aarav8861/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<br />
+
+<div align="center">
+  <sub>Open to interesting backend, distributed systems, and applied AI roles — reach out anytime at <a href="mailto:guptaaarav44@gmail.com">guptaaarav44@gmail.com</a>.</sub>
+</div>
+
+<!-- Subtle Divider Footer -->
+<img width="100%" src="./assets/footer.svg" alt="" />
