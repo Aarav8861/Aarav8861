@@ -59,8 +59,8 @@ I'm a **Software Engineer II at Barclays** working where hard distributed-system
 ### Activity & Stats
 
 <div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=Aarav8861&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c2a4ff&icon_color=c2a4ff&text_color=eae5ec&ring_color=c2a4ff" alt="Aarav's GitHub Stats" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aarav8861&layout=compact&hide_border=true&bg_color=0d1117&title_color=c2a4ff&text_color=eae5ec&langs_count=6" alt="Top Languages" />
+  <img height="158" src="https://github-readme-stats-fast.vercel.app/api?username=Aarav8861&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c2a4ff&icon_color=c2a4ff&text_color=eae5ec&ring_color=c2a4ff" alt="Aarav's GitHub Stats" />
+  <img height="158" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Aarav8861&layout=compact&hide_border=true&bg_color=0d1117&title_color=c2a4ff&text_color=eae5ec&langs_count=6" alt="Top Languages" />
 </div>
 
 <div align="center">
